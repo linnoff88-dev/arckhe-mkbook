@@ -1,13 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-BR" class="dark">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Setup guiado — Gere sua bíblia | mkbook</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = { darkMode: 'class', theme: { extend: { colors: {
-      primary: '#FACC15', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
+      primary: '#6C67BD', dark: { 900: '#111827', 800: '#1f2937', 700: '#374151', 600: '#4b5563' }
     }}}}
   </script>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -27,16 +28,16 @@
     html:not(.dark) .text-emerald-400 { color: #059669; }
     html:not(.dark) .bg-emerald-500\/20 { background-color: rgba(5,150,105,0.12); }
     html:not(.dark) [class*="bg-gradient-to"] { background-image: none !important; }
-    html:not(.dark) .text-primary { color: #a16207; }
+    html:not(.dark) .text-primary { color: #6C67BD; }
     html:not(.dark) .bg-primary\/10 { background-color: rgba(161,98,7,0.08); }
     html:not(.dark) .border-primary\/40 { border-color: rgba(161,98,7,0.25); }
-    html:not(.dark) .text-sky-400 { color: #0369a1; }
-    html:not(.dark) .text-yellow-400 { color: #a16207; }
+    html:not(.dark) .text-sky-400 { color: #697B93; }
+    html:not(.dark) .text-yellow-400 { color: #6C67BD; }
     html:not(.dark) .bg-dark-900\/95 { background-color: rgba(255,255,255,0.95); }
     .dark .border-dark-600 { border-color: #374151; }
 
     input, textarea { background-color: rgb(31 41 55); color: rgb(229 231 235); border: 1px solid rgb(75 85 99); border-radius: 8px; padding: 10px 14px; width: 100%; font-family: inherit; font-size: 14px; }
-    input:focus, textarea:focus { outline: none; border-color: #FACC15; }
+    input:focus, textarea:focus { outline: none; border-color: #6C67BD; }
     textarea { min-height: 100px; resize: vertical; }
     html:not(.dark) input, html:not(.dark) textarea { background-color: #ffffff; color: #111827; border-color: #d1d5db; }
     label { display: block; font-weight: 600; font-size: 14px; margin-bottom: 6px; color: rgb(229 231 235); }
@@ -47,7 +48,7 @@
     .step.active { display: block; }
     .progress-dot { width: 32px; height: 32px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 13px; }
     .progress-dot.done { background-color: rgba(5,150,105,0.2); color: #34d399; }
-    .progress-dot.active { background-color: #FACC15; color: #111827; }
+    .progress-dot.active { background-color: #6C67BD; color: #111827; }
     .progress-dot.pending { background-color: #374151; color: #6b7280; }
     html:not(.dark) .progress-dot.pending { background-color: #e5e7eb; color: #9ca3af; }
     .progress-line { flex: 1; height: 2px; background-color: #374151; }
@@ -393,7 +394,7 @@ ${v('red_lines') || '(o que o livro NUNCA faz)'}
       const words = e.target.value.trim().split(/\s+/).filter(w => w.length > 0).length;
       const target = 2000;
       const wc = document.getElementById('word_count');
-      const color = words >= target ? 'color: #34d399' : words >= 500 ? 'color: #FACC15' : 'color: #9ca3af';
+      const color = words >= target ? 'color: #34d399' : words >= 500 ? 'color: #6C67BD' : 'color: #9ca3af';
       wc.style.cssText = color;
       wc.textContent = `${words.toLocaleString('pt-BR')} palavras (alvo: 2.000+)${words >= target ? ' ✓' : ''}`;
     });
