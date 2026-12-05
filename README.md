@@ -25,7 +25,7 @@ git clone https://github.com/linnoff88-dev/arckhe-mkbook.git && cd mkbook
 
 | Modo | Como rodar | Quando usar |
 |---|---|---|
-| **Web (visual)** | Acesse [https://linnoff88-dev.github.io/arckhe-mkbook/setup/](https://linnoff88-dev.github.io/arckhe-mkbook/setup/) → preencha 12 perguntas → baixe `bible.md` → coloque na raiz do projeto | Quer ver progresso visual, prefere formulário com previews |
+| **Web (visual)** | Acesse [https://linnoff88-dev.github.io/arckhe-mkbook/](https://linnoff88-dev.github.io/arckhe-mkbook/) → preencha 12 perguntas → baixe `bible.md` → coloque na raiz do projeto | Quer ver progresso visual, prefere formulário com previews |
 | **CLI (terminal)** | `./scripts/setup.sh` | Já tá no terminal, prefere fluxo rápido sem trocar de janela |
 | **Manual** | `./scripts/new-book.sh "Título"` + edita `bible.md` direto | Já fez antes, sabe o que quer preencher |
 
