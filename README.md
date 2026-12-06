@@ -6,7 +6,7 @@
 
 Baseado no framework dos 7 prompts (Idea → Outline → Chapter → Edit → Launch → Publishing → Monetization), mas operando como **pipeline real de arquivos versionados** — não prompts soltos no chat.
 
-🌐 **Curso completo (GitHub Pages):** [https://linnoff88-dev.github.io/arckhe-mkbook/mkbook](https://linnoff88-dev.github.io/arckhe-mkbook/)
+🌐 **Curso completo (GitHub Pages):** [https://linnoff88-dev.github.io/arckhe-mkbook/mkbook/](https://linnoff88-dev.github.io/arckhe-mkbook/)
 📖 **Repositório:** [github.com/linnoff88-dev/arckhe-mkbook](https://github.com/linnoff88-dev/arckhe-mkbook)
 
 ---
@@ -303,7 +303,7 @@ O treinamento completo em 4 trilhas (16 módulos · 96 tópicos) está em `docs/
 
 Deploy automático via `.github/workflows/pages.yml`. Após push, vai pro ar em ~2 min.
 
-URL: **[https://linnoff88-dev.github.io/arckhe-mkbook/mkbook](https://linnoff88-dev.github.io/arckhe-mkbook/)**
+URL: **[https://linnoff88-dev.github.io/arckhe-mkbook/mkbook/](https://linnoff88-dev.github.io/arckhe-mkbook/)**
 
 ---
 
@@ -315,4 +315,4 @@ MIT — use, modifique, publique seu livro e fique com 100% da grana.
 
 ## 🙏 Créditos
 
-Framework dos 7 prompts originais: domínio público (viralizou em 2024). Implementação como pipeline em arquivos versionados: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mkbook).
+Framework dos 7 prompts originais: domínio público (viralizou em 2024). Implementação como pipeline em arquivos versionados: [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-mkbook/).
